@@ -14,8 +14,11 @@ I discuss xv6 default option.
 [Description](https://dortmoot.tistory.com/27)
 
 XV6's isolation unit is process.
+
 Kernel support isolation with user, kernel mode / address space / time-slicing thread.
-This is why processes have own's process ( docker container or Linux Container is same ) 
+
+This is why processes have own's process ( docker container or Linux Container is same ).
+
 Page table support process's address space with identity.
 
-If you use Thread concept, you have to use Pthread(Posix Thread)
+If you use Thread concept, you have to use Pthread(Posix Thread).
